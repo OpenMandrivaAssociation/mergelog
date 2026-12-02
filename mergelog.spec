@@ -1,7 +1,7 @@
 Summary:	Merges httpd log files by date
 Name:		mergelog
 Version:	4.5
-Release:	7
+Release:	8
 Group:		System/Servers
 License:	GPLv2
 URL:		https://mergelog.sourceforge.net/
